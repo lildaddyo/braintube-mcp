@@ -1,0 +1,9 @@
+{
+  "name": "braintube",
+  "description": "Search, cite and save to your BrainTube knowledge base (YouTube, podcasts, articles, PDFs, notes) from Claude.",
+  "version": "3.25.0",
+  "author": { "name": "BrainTube", "url": "https://brain-tube.com" },
+  "homepage": "https://brain-tube.com",
+  "repository": "https://github.com/lildaddyo/braintube-mcp",
+  "license": "Elastic-2.0"
+}

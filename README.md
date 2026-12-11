@@ -50,6 +50,32 @@ claude mcp add --transport http --scope user braintube https://mcp.brain-tube.co
 
 Step-by-step setup for each client, plus how BrainTube compares with other MCP memory servers: [How to give Claude long-term memory with MCP](https://brain-tube.com/guide/give-your-ai-memory-mcp).
 
+## Credentials: what goes where
+
+- **Your BrainTube sign-in or API key goes only to BrainTube.** The plugin connects to `https://mcp.brain-tube.com/mcp`, BrainTube's own server (domain `brain-tube.com`). OAuth is the default and needs no key. If you use an API key instead, it is a **BrainTube** key (`bt_...`, from app.brain-tube.com → Settings → AI Integrations), sent in the `X-BrainTube-Token` header to that same host and nowhere else.
+- **Optional third-party keys BrainTube receives.** Two optional tools take another company's key so BrainTube can import your content: `set_notion_api_key` (a **Notion** integration token) and `connect_readwise` (a **Readwise** access token). If you use them, BrainTube receives that key, stores it encrypted for your account, and uses it only to call Notion's or Readwise's API to import your pages or highlights. You can leave both unused. The plugin never reads environment variables, files or other credentials from your machine.
+
+## AI models that write answers
+
+Most tools return your saved passages and Claude writes the answer. A few tools send your request to another AI model, run by BrainTube's backend, that writes the text itself:
+
+- `chat_with_brain` (answers from a public Brain) and `compile_knowledge` (concept articles): written by models from **OpenAI** and **Anthropic**, called by BrainTube's servers (some through the Lovable AI Gateway).
+- Item summaries: written by **Anthropic Claude Haiku**, called by BrainTube's servers.
+- Search uses **OpenAI** embeddings and query translation to find results; it does not write answers.
+
+## Tools that change data
+
+Read-only tools (search, grep, fetch, related, stats and similar) never change anything. These tools change data **in your own BrainTube account only**; none of them sends messages, publishes, pays or changes who can access your data:
+
+- **Save / import:** `ingest_content`, `bulk_ingest`, `import_youtube_videos`, `ingest_notion_page`, `ingest_notion_database`, `sync_readwise` add items to your library.
+- **Edit / delete:** `add_note` saves or **replaces** an item's note; `tag_item` adds or **removes** tags; `toggle_bookmark` bookmarks or un-bookmarks; `set_search_preferences` changes your result size.
+- **Connect accounts:** `set_notion_api_key`, `connect_readwise` store a third-party key (see above).
+- **Create a key:** `generate_api_key` creates a new BrainTube API key for your account.
+- **Maintenance:** `compile_knowledge`, `backfill_embeddings`, `recompute_salience`, `compute_centrality` rebuild derived data for your library.
+- **Admin only** (not available to normal accounts): security and firewall tools that acknowledge alerts or change firewall rules.
+
+Clients that support MCP tool annotations mark every one of these as a write tool, and those that can delete or replace data as destructive, so your client asks before running them.
+
 ## Links
 
 - Website: [brain-tube.com](https://brain-tube.com)
