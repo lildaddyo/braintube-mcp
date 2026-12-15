@@ -9,7 +9,7 @@ The plugin connects to BrainTube's hosted server at `https://mcp.brain-tube.com/
 - **Search and cite your own library** — semantic and keyword search over everything you've saved, with citations back to the source.
 - **Read a YouTube video from its link** — `watch_video` returns the parts of the transcript that answer your question, each with a link that opens the video at that second, and saves the video to your library.
 - **Save from Claude** — Claude can save what it finds into BrainTube, add notes and tag items in the same session.
-- **Per-user isolation** — you only ever see your own library.
+- **Per-user isolation** — your library is yours; nobody else sees it unless you make a Brain public.
 
 ## Skills
 
