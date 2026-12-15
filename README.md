@@ -16,7 +16,7 @@ Your AI can search and cite your own corpus instead of starting every conversati
 - **Save from your AI** — your AI can save what it finds into BrainTube, add notes and tag items in the same session
 - **Read a YouTube video from its link** — `watch_video` returns the parts of the transcript that answer your question, each with a link that opens the video at that second, and saves the video to your library
 - **Related items and session context** across your corpus
-- **Per-user isolation** — JWT-scoped access; you only ever see your own corpus
+- **Per-user isolation** — JWT-scoped access; your library is yours, and nobody else sees it unless you make a Brain public
 
 ## Quickstart
 

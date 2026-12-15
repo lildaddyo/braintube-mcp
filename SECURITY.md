@@ -20,9 +20,12 @@ at the AI that reads it (prompt injection). BrainTube's position:
 - **Risky actions need you.** Batch writes and anything that changes a credential ask you for
   confirmation in your AI client. The AI cannot answer that prompt for you.
 - **Tenant isolation.** Every request is scoped to the account behind a validated OAuth token or
-  API key; you only ever see your own library.
-- **No outbound fetches on your behalf.** BrainTube stores the text your client sends; it does not
-  fetch URLs you ask it to save.
+  API key. You see your own library, plus a Brain another user chose to make public when you ask
+  `chat_with_brain` about it; nobody else sees your library unless you make a Brain public.
+- **Which tools reach outside BrainTube.** `watch_video`, `import_youtube_videos`,
+  `list_channel_videos` and `bulk_ingest` fetch the YouTube videos, channels or links you give them,
+  and `chat_with_brain` answers from a public Brain; all five are marked open-world in their MCP
+  tool annotations. Other save tools store the text your client sends.
 
 ## Scope
 
