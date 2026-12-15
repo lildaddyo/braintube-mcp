@@ -9,5 +9,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          bad=$(git ls-files | grep -Ev '^(README\.md|SECURITY\.md|LICENSE|server\.json|\.mcp\.json|\.claude-plugin/plugin\.json|docs/[^/]+\.md|\.github/workflows/no-source\.yml)$' || true)
+          bad=$(git ls-files | grep -Ev '^(README\.md|SECURITY\.md|LICENSE|server\.json|\.mcp\.json|\.claude-plugin/plugin\.json|\.claude-plugin/icon\.png|docs/[^/]+\.md|skills/[a-z0-9-]+/SKILL\.md|\.github/workflows/no-source\.yml)$' || true)
           if [ -n "$bad" ]; then echo "Files not allowed in the public listing repo:"; echo "$bad"; exit 1; fi

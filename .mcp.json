@@ -2,7 +2,7 @@
   "mcpServers": {
     "braintube": {
       "type": "http",
-      "url": "https://mcp.brain-tube.com/mcp"
+      "url": "https://mcp.brain-tube.com/mcp/directory"
     }
   }
 }
