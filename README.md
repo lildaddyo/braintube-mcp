@@ -83,7 +83,7 @@ Read-only tools (search, grep, fetch, related, stats and similar) never change a
 - **Maintenance:** `compile_knowledge`, `backfill_embeddings`, `recompute_salience`, `compute_centrality` rebuild derived data for your library.
 - **Admin only** (not available to normal accounts): security and firewall tools that acknowledge alerts or change firewall rules.
 
-Clients that support MCP tool annotations mark every one of these as a write tool, and those that can delete or replace data as destructive, so your client asks before running them.
+Every one of these is marked as not read-only in its MCP tool annotations, so clients that show annotations can ask before running it. `add_note` (replaces a note), `tag_item` (removes tags) and `toggle_bookmark` (un-bookmarks) are not marked destructive: they change one field of your own item and can be set back.
 
 ## Links
 
