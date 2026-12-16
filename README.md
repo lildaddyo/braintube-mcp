@@ -53,11 +53,16 @@ Step-by-step setup for each client, plus how BrainTube compares with other MCP m
 
 ## Plugin skills
 
-Installed as a plugin, BrainTube adds three skills that tell your AI how to use the tools well. They contain instructions only: no scripts, no hooks, nothing that runs on your machine.
+Installed as a plugin, BrainTube adds six skills and four commands that tell your AI how to use the tools well. They contain instructions only: no scripts, no hooks, nothing that runs on your machine.
 
 - **read-youtube-link** — when you share a YouTube link or ask what a video says, it calls `watch_video` and answers from the transcript. A video that is not in your library yet is saved first, which uses one of your plan's included saves or credits; the skill tells you when that happened.
 - **check-saved-library** — when you ask about your own saved content, it picks the right search tool and answers from the passages it returns.
 - **cite-moments** — every point taken from a video gets the link that opens it at that second; other items are cited by title and link.
+- **research-brief**: a cited synthesis across your saved items. Where sources disagree, it shows both sides and says which statement is newer.
+- **project-context**: in Claude Code or Cowork, finds what you saved about the project's libraries and topics and offers it as context (written to CLAUDE.md only if you say so).
+- **save-anything**: saves articles, pages, PDF text, notes or a session's findings to your library, with tags. Notes and tags change only when you ask.
+
+Commands: `/bt-brief <topic>`, `/bt-context`, `/bt-save <url | text | findings>`, `/bt-digest [hours]`.
 
 ## Credentials: what goes where
 
