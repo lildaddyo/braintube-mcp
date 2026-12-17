@@ -55,6 +55,14 @@ Step-by-step setup for each client, plus how BrainTube compares with other MCP m
 
 Installed as a plugin, BrainTube adds six skills and four commands that tell your AI how to use the tools well. They contain instructions only: no scripts, no hooks, nothing that runs on your machine.
 
+Install in Claude Code (2.1.275 or later):
+
+```
+/plugin install braintube --marketplace lildaddyo/braintube-mcp
+```
+
+On an older Claude Code, add the marketplace first: `/plugin marketplace add lildaddyo/braintube-mcp`, then `/plugin install braintube@braintube`. The plugin also connects the BrainTube server; sign in when prompted.
+
 - **read-youtube-link** — when you share a YouTube link or ask what a video says, it calls `watch_video` and answers from the transcript. A video that is not in your library yet is saved first, which uses one of your plan's included saves or credits; the skill tells you when that happened.
 - **check-saved-library** — when you ask about your own saved content, it picks the right search tool and answers from the passages it returns.
 - **cite-moments** — every point taken from a video gets the link that opens it at that second; other items are cited by title and link.
