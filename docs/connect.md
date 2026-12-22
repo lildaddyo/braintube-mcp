@@ -19,5 +19,6 @@ Create a key at app.brain-tube.com → Settings → AI Integrations and send it 
 ## Guides
 
 - Setup per client: https://brain-tube.com/connect
+- n8n, Make and webhooks (templates included): [automation.md](automation.md)
 - Long-term memory with MCP: https://brain-tube.com/guide/give-your-ai-memory-mcp
 - Support: https://brain-tube.com/contact
