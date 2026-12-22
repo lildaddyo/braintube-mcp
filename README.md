@@ -103,6 +103,7 @@ Every one of these is marked as not read-only in its MCP tool annotations, so cl
 
 - Website: [brain-tube.com](https://brain-tube.com)
 - MCP setup guide: [brain-tube.com/connect](https://brain-tube.com/connect)
+- n8n, Make and webhooks: [docs/automation.md](docs/automation.md)
 - Official MCP registry: `io.github.lildaddyo/braintube-mcp`
 - Privacy: [brain-tube.com/privacy](https://brain-tube.com/privacy)
 - Support: [brain-tube.com/contact](https://brain-tube.com/contact)
